@@ -249,7 +249,8 @@
     "isPollingActive": true,
     "totalParsed": 0,
     "totalNotified": 8,
-    "lastCheckStatus": "success",
-    "lastCheckedAt": "2026-12-01T11:02:53.262Z"
+    "lastCheckStatus": "error",
+    "lastCheckedAt": "2026-12-02T08:48:52.245Z",
+    "lastCheckError": "Failed to fetch from candidate URLs: https://tauriwow.com/vipdsh/ajax/characterah, https://tauriwow.com/character.php"
   }
 }
